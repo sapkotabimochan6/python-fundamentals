@@ -1,4 +1,4 @@
-# Different operations between variables
+# Different operations between variables.
 a=int(input("Enter first number: "))
 b=int(input("Enter second number: "))
 print(f"Their sum is {a+b}")
