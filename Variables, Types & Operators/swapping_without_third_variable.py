@@ -1,4 +1,4 @@
-# Swapping the value of two variable with each other without the third variable
+# Swapping the value of two variable with each other without the third variable.
 a=1
 b=2
 print(a,b)
