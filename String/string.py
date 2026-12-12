@@ -1,3 +1,4 @@
+# Counting the number of vowels and consonant
 a=input("Enter a string (word): ")
 Vc=0
 Cc=0
